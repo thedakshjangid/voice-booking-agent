@@ -1,0 +1,155 @@
+{
+  "overall": {
+    "calls": 600,
+    "containment_rate_pct": 87.0,
+    "containment_excl_human_requests_pct": 95.9,
+    "correct_booking_rate_pct": 86.7,
+    "wrong_booking_rate_pct": 0.3,
+    "avg_turns_when_booked": 4.63,
+    "human_requests_transferred_pct": 93.3,
+    "p95_agent_turn_ms": 0.153
+  },
+  "by_asr_word_error": {
+    "0%": {
+      "calls": 200,
+      "containment_rate_pct": 90.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 90.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 4.33,
+      "human_requests_transferred_pct": 100.0,
+      "p95_agent_turn_ms": 0.114
+    },
+    "10%": {
+      "calls": 200,
+      "containment_rate_pct": 87.5,
+      "containment_excl_human_requests_pct": 96.7,
+      "correct_booking_rate_pct": 87.5,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 4.62,
+      "human_requests_transferred_pct": 95.0,
+      "p95_agent_turn_ms": 0.138
+    },
+    "20%": {
+      "calls": 200,
+      "containment_rate_pct": 83.5,
+      "containment_excl_human_requests_pct": 91.1,
+      "correct_booking_rate_pct": 82.5,
+      "wrong_booking_rate_pct": 1.0,
+      "avg_turns_when_booked": 4.95,
+      "human_requests_transferred_pct": 85.0,
+      "p95_agent_turn_ms": 0.153
+    }
+  },
+  "by_scenario_at_10pct_noise": {
+    "happy": {
+      "calls": 20,
+      "containment_rate_pct": 100.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 100.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 4.15,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.072
+    },
+    "all_at_once": {
+      "calls": 20,
+      "containment_rate_pct": 100.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 100.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 2.35,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.124
+    },
+    "correct_day": {
+      "calls": 20,
+      "containment_rate_pct": 100.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 100.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 5.5,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.138
+    },
+    "correct_time": {
+      "calls": 20,
+      "containment_rate_pct": 100.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 100.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 5.5,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.097
+    },
+    "taken_slot": {
+      "calls": 20,
+      "containment_rate_pct": 100.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 100.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 5.35,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.083
+    },
+    "closed_day": {
+      "calls": 20,
+      "containment_rate_pct": 90.0,
+      "containment_excl_human_requests_pct": 90.0,
+      "correct_booking_rate_pct": 90.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 5.28,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.087
+    },
+    "interrupt": {
+      "calls": 20,
+      "containment_rate_pct": 100.0,
+      "containment_excl_human_requests_pct": 100.0,
+      "correct_booking_rate_pct": 100.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 4.2,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.086
+    },
+    "silence": {
+      "calls": 20,
+      "containment_rate_pct": 85.0,
+      "containment_excl_human_requests_pct": 85.0,
+      "correct_booking_rate_pct": 85.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 5.18,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.085
+    },
+    "human": {
+      "calls": 20,
+      "containment_rate_pct": 5.0,
+      "containment_excl_human_requests_pct": null,
+      "correct_booking_rate_pct": 5.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 5,
+      "human_requests_transferred_pct": 95.0,
+      "p95_agent_turn_ms": 0.071
+    },
+    "flaky_backend": {
+      "calls": 20,
+      "containment_rate_pct": 95.0,
+      "containment_excl_human_requests_pct": 95.0,
+      "correct_booking_rate_pct": 95.0,
+      "wrong_booking_rate_pct": 0.0,
+      "avg_turns_when_booked": 4.21,
+      "human_requests_transferred_pct": null,
+      "p95_agent_turn_ms": 0.078
+    }
+  },
+  "transfer_reasons_excluding_requested": {
+    "could not understand caller": 21,
+    "call too long": 1
+  },
+  "flaky_backend_35pct_failures": {
+    "containment_without_retries_pct": 40.0,
+    "containment_with_2_retries_pct": 93.0,
+    "calls_each": 100
+  }
+}

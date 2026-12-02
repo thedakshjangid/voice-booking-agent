@@ -1,0 +1,6 @@
+{
+  "name": "voice-agent-test-client",
+  "private": true,
+  "scripts": { "build": "tsc", "call": "tsc && node dist/call.js" },
+  "devDependencies": { "typescript": "^5.4.0", "@types/node": "^20.11.0" }
+}

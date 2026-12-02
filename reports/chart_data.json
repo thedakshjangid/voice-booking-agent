@@ -1,0 +1,17 @@
+{
+  "0%": {
+    "contained": 100.0,
+    "right": 100.0,
+    "wrong": 0.0
+  },
+  "10%": {
+    "contained": 96.7,
+    "right": 96.7,
+    "wrong": 0.0
+  },
+  "20%": {
+    "contained": 91.1,
+    "right": 90.0,
+    "wrong": 1.1
+  }
+}

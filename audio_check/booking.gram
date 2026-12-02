@@ -1,0 +1,7 @@
+#JSGF V1.0;
+grammar booking;
+public <utt> = <word>+;
+<word> = <day> | <time> | <filler>;
+<day> = monday | tuesday | wednesday | thursday | friday | saturday | sunday | today | tomorrow;
+<time> = one | two | three | four | five | six | seven | eight | nine | ten | eleven | twelve | thirty | fifteen | am | pm | morning | afternoon | evening;
+<filler> = at | on | please | how | about | the | i | can | do | uh | um | yes | no;

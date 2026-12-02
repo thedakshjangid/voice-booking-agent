@@ -1,0 +1,601 @@
+kind,seed,noise,retries,outcome,reason,correct_booking,wrong_booking,turns,barge_ins,api_retries,p95_turn_ms
+happy,1000,0.0,2,booked,,True,False,4,0,0,0.109
+happy,1031,0.0,2,booked,,True,False,4,0,0,0.079
+happy,1062,0.0,2,booked,,True,False,4,0,0,0.059
+happy,1093,0.0,2,booked,,True,False,4,0,0,0.045
+happy,1124,0.0,2,booked,,True,False,4,0,0,0.039
+happy,1155,0.0,2,booked,,True,False,4,0,0,0.047
+happy,1186,0.0,2,booked,,True,False,4,0,0,0.063
+happy,1217,0.0,2,booked,,True,False,4,0,0,0.046
+happy,1248,0.0,2,booked,,True,False,4,0,0,0.042
+happy,1279,0.0,2,booked,,True,False,4,0,0,0.054
+happy,1310,0.0,2,booked,,True,False,4,0,0,0.045
+happy,1341,0.0,2,booked,,True,False,4,0,0,0.087
+happy,1372,0.0,2,booked,,True,False,4,0,0,0.074
+happy,1403,0.0,2,booked,,True,False,4,0,0,0.063
+happy,1434,0.0,2,booked,,True,False,4,0,0,0.054
+happy,1465,0.0,2,booked,,True,False,4,0,0,0.045
+happy,1496,0.0,2,booked,,True,False,4,0,0,0.069
+happy,1527,0.0,2,booked,,True,False,4,0,0,0.047
+happy,1558,0.0,2,booked,,True,False,4,0,0,0.089
+happy,1589,0.0,2,booked,,True,False,4,0,0,0.04
+all_at_once,1001,0.0,2,booked,,True,False,2,0,0,0.035
+all_at_once,1032,0.0,2,booked,,True,False,2,0,0,0.074
+all_at_once,1063,0.0,2,booked,,True,False,2,0,0,0.047
+all_at_once,1094,0.0,2,booked,,True,False,2,0,0,0.081
+all_at_once,1125,0.0,2,booked,,True,False,2,0,0,0.048
+all_at_once,1156,0.0,2,booked,,True,False,2,0,0,0.024
+all_at_once,1187,0.0,2,booked,,True,False,2,0,0,0.072
+all_at_once,1218,0.0,2,booked,,True,False,2,0,0,0.024
+all_at_once,1249,0.0,2,booked,,True,False,2,0,0,0.034
+all_at_once,1280,0.0,2,booked,,True,False,2,0,0,0.057
+all_at_once,1311,0.0,2,booked,,True,False,2,0,0,0.03
+all_at_once,1342,0.0,2,booked,,True,False,2,0,0,0.024
+all_at_once,1373,0.0,2,booked,,True,False,2,0,0,0.047
+all_at_once,1404,0.0,2,booked,,True,False,2,0,0,0.045
+all_at_once,1435,0.0,2,booked,,True,False,2,0,0,0.072
+all_at_once,1466,0.0,2,booked,,True,False,2,0,0,0.059
+all_at_once,1497,0.0,2,booked,,True,False,2,0,0,0.035
+all_at_once,1528,0.0,2,booked,,True,False,2,0,0,0.047
+all_at_once,1559,0.0,2,booked,,True,False,2,0,0,0.072
+all_at_once,1590,0.0,2,booked,,True,False,2,0,0,0.083
+correct_day,1002,0.0,2,booked,,True,False,5,0,0,0.076
+correct_day,1033,0.0,2,booked,,True,False,5,0,0,0.075
+correct_day,1064,0.0,2,booked,,True,False,5,0,0,0.075
+correct_day,1095,0.0,2,booked,,True,False,5,0,0,0.086
+correct_day,1126,0.0,2,booked,,True,False,5,0,0,0.07
+correct_day,1157,0.0,2,booked,,True,False,5,0,0,0.106
+correct_day,1188,0.0,2,booked,,True,False,5,0,0,0.045
+correct_day,1219,0.0,2,booked,,True,False,5,0,0,0.059
+correct_day,1250,0.0,2,booked,,True,False,5,0,0,0.093
+correct_day,1281,0.0,2,booked,,True,False,5,0,0,0.092
+correct_day,1312,0.0,2,booked,,True,False,5,0,0,0.044
+correct_day,1343,0.0,2,booked,,True,False,5,0,0,0.114
+correct_day,1374,0.0,2,booked,,True,False,5,0,0,0.059
+correct_day,1405,0.0,2,booked,,True,False,5,0,0,0.074
+correct_day,1436,0.0,2,booked,,True,False,5,0,0,0.06
+correct_day,1467,0.0,2,booked,,True,False,5,0,0,0.11
+correct_day,1498,0.0,2,booked,,True,False,5,0,0,0.074
+correct_day,1529,0.0,2,booked,,True,False,5,0,0,0.051
+correct_day,1560,0.0,2,booked,,True,False,5,0,0,0.074
+correct_day,1591,0.0,2,booked,,True,False,5,0,0,0.057
+correct_time,1003,0.0,2,booked,,True,False,5,0,0,0.069
+correct_time,1034,0.0,2,booked,,True,False,5,0,0,0.061
+correct_time,1065,0.0,2,booked,,True,False,5,0,0,0.084
+correct_time,1096,0.0,2,booked,,True,False,5,0,0,0.082
+correct_time,1127,0.0,2,booked,,True,False,5,0,0,0.057
+correct_time,1158,0.0,2,booked,,True,False,5,0,0,0.076
+correct_time,1189,0.0,2,booked,,True,False,5,0,0,0.062
+correct_time,1220,0.0,2,booked,,True,False,5,0,0,0.052
+correct_time,1251,0.0,2,booked,,True,False,5,0,0,0.069
+correct_time,1282,0.0,2,booked,,True,False,5,0,0,0.079
+correct_time,1313,0.0,2,booked,,True,False,5,0,0,0.068
+correct_time,1344,0.0,2,booked,,True,False,5,0,0,0.063
+correct_time,1375,0.0,2,booked,,True,False,5,0,0,0.083
+correct_time,1406,0.0,2,booked,,True,False,5,0,0,0.082
+correct_time,1437,0.0,2,booked,,True,False,5,0,0,0.082
+correct_time,1468,0.0,2,booked,,True,False,5,0,0,0.064
+correct_time,1499,0.0,2,booked,,True,False,5,0,0,0.039
+correct_time,1530,0.0,2,booked,,True,False,5,0,0,0.073
+correct_time,1561,0.0,2,booked,,True,False,5,0,0,0.102
+correct_time,1592,0.0,2,booked,,True,False,5,0,0,0.055
+taken_slot,1004,0.0,2,booked,,True,False,5,0,0,0.075
+taken_slot,1035,0.0,2,booked,,True,False,5,0,0,0.048
+taken_slot,1066,0.0,2,booked,,True,False,5,0,0,0.064
+taken_slot,1097,0.0,2,booked,,True,False,5,0,0,0.052
+taken_slot,1128,0.0,2,booked,,True,False,5,0,0,0.045
+taken_slot,1159,0.0,2,booked,,True,False,5,0,0,0.06
+taken_slot,1190,0.0,2,booked,,True,False,5,0,0,0.084
+taken_slot,1221,0.0,2,booked,,True,False,5,0,0,0.062
+taken_slot,1252,0.0,2,booked,,True,False,5,0,0,0.071
+taken_slot,1283,0.0,2,booked,,True,False,5,0,0,0.046
+taken_slot,1314,0.0,2,booked,,True,False,5,0,0,0.068
+taken_slot,1345,0.0,2,booked,,True,False,5,0,0,0.05
+taken_slot,1376,0.0,2,booked,,True,False,5,0,0,0.071
+taken_slot,1407,0.0,2,booked,,True,False,5,0,0,0.046
+taken_slot,1438,0.0,2,booked,,True,False,5,0,0,0.071
+taken_slot,1469,0.0,2,booked,,True,False,5,0,0,0.066
+taken_slot,1500,0.0,2,booked,,True,False,5,0,0,0.065
+taken_slot,1531,0.0,2,booked,,True,False,5,0,0,0.067
+taken_slot,1562,0.0,2,booked,,True,False,5,0,0,0.057
+taken_slot,1593,0.0,2,booked,,True,False,5,0,0,0.056
+closed_day,1005,0.0,2,booked,,True,False,5,0,0,0.08
+closed_day,1036,0.0,2,booked,,True,False,5,0,0,0.078
+closed_day,1067,0.0,2,booked,,True,False,5,0,0,0.079
+closed_day,1098,0.0,2,booked,,True,False,5,0,0,0.076
+closed_day,1129,0.0,2,booked,,True,False,5,0,0,0.074
+closed_day,1160,0.0,2,booked,,True,False,5,0,0,0.07
+closed_day,1191,0.0,2,booked,,True,False,5,0,0,0.074
+closed_day,1222,0.0,2,booked,,True,False,5,0,0,0.067
+closed_day,1253,0.0,2,booked,,True,False,5,0,0,0.069
+closed_day,1284,0.0,2,booked,,True,False,5,0,0,0.074
+closed_day,1315,0.0,2,booked,,True,False,5,0,0,0.052
+closed_day,1346,0.0,2,booked,,True,False,5,0,0,0.064
+closed_day,1377,0.0,2,booked,,True,False,5,0,0,0.075
+closed_day,1408,0.0,2,booked,,True,False,5,0,0,0.084
+closed_day,1439,0.0,2,booked,,True,False,5,0,0,0.076
+closed_day,1470,0.0,2,booked,,True,False,5,0,0,0.052
+closed_day,1501,0.0,2,booked,,True,False,5,0,0,0.076
+closed_day,1532,0.0,2,booked,,True,False,5,0,0,0.074
+closed_day,1563,0.0,2,booked,,True,False,5,0,0,0.046
+closed_day,1594,0.0,2,booked,,True,False,5,0,0,0.069
+interrupt,1006,0.0,2,booked,,True,False,4,1,0,0.075
+interrupt,1037,0.0,2,booked,,True,False,4,1,0,0.063
+interrupt,1068,0.0,2,booked,,True,False,4,1,0,0.079
+interrupt,1099,0.0,2,booked,,True,False,4,1,0,0.044
+interrupt,1130,0.0,2,booked,,True,False,4,1,0,0.044
+interrupt,1161,0.0,2,booked,,True,False,4,1,0,0.041
+interrupt,1192,0.0,2,booked,,True,False,4,1,0,0.074
+interrupt,1223,0.0,2,booked,,True,False,4,1,0,0.05
+interrupt,1254,0.0,2,booked,,True,False,4,1,0,0.042
+interrupt,1285,0.0,2,booked,,True,False,4,1,0,0.059
+interrupt,1316,0.0,2,booked,,True,False,4,1,0,0.074
+interrupt,1347,0.0,2,booked,,True,False,4,1,0,0.055
+interrupt,1378,0.0,2,booked,,True,False,4,1,0,0.071
+interrupt,1409,0.0,2,booked,,True,False,4,1,0,0.038
+interrupt,1440,0.0,2,booked,,True,False,4,1,0,0.042
+interrupt,1471,0.0,2,booked,,True,False,4,1,0,0.045
+interrupt,1502,0.0,2,booked,,True,False,4,1,0,0.079
+interrupt,1533,0.0,2,booked,,True,False,4,1,0,0.044
+interrupt,1564,0.0,2,booked,,True,False,4,1,0,0.051
+interrupt,1595,0.0,2,booked,,True,False,4,1,0,0.045
+silence,1007,0.0,2,booked,,True,False,5,0,0,0.038
+silence,1038,0.0,2,booked,,True,False,5,0,0,0.049
+silence,1069,0.0,2,booked,,True,False,5,0,0,0.045
+silence,1100,0.0,2,booked,,True,False,5,0,0,0.042
+silence,1131,0.0,2,booked,,True,False,5,0,0,0.037
+silence,1162,0.0,2,booked,,True,False,5,0,0,0.051
+silence,1193,0.0,2,booked,,True,False,5,0,0,0.051
+silence,1224,0.0,2,booked,,True,False,5,0,0,0.069
+silence,1255,0.0,2,booked,,True,False,5,0,0,0.042
+silence,1286,0.0,2,booked,,True,False,5,0,0,0.05
+silence,1317,0.0,2,booked,,True,False,5,0,0,0.047
+silence,1348,0.0,2,booked,,True,False,5,0,0,0.053
+silence,1379,0.0,2,booked,,True,False,5,0,0,0.056
+silence,1410,0.0,2,booked,,True,False,5,0,0,0.067
+silence,1441,0.0,2,booked,,True,False,5,0,0,0.066
+silence,1472,0.0,2,booked,,True,False,5,0,0,0.054
+silence,1503,0.0,2,booked,,True,False,5,0,0,0.054
+silence,1534,0.0,2,booked,,True,False,5,0,0,0.053
+silence,1565,0.0,2,booked,,True,False,5,0,0,0.053
+silence,1596,0.0,2,booked,,True,False,5,0,0,0.043
+human,1008,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.044
+human,1039,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.054
+human,1070,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.056
+human,1101,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.054
+human,1132,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.037
+human,1163,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1194,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1225,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.042
+human,1256,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.044
+human,1287,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1318,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1349,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.051
+human,1380,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.052
+human,1411,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.041
+human,1442,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.057
+human,1473,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.03
+human,1504,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.03
+human,1535,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.054
+human,1566,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.045
+human,1597,0.0,2,transferred,caller asked for a person,False,False,2,0,0,0.101
+flaky_backend,1009,0.0,2,booked,,True,False,4,0,2,0.081
+flaky_backend,1040,0.0,2,booked,,True,False,4,0,2,0.054
+flaky_backend,1071,0.0,2,booked,,True,False,4,0,1,0.056
+flaky_backend,1102,0.0,2,booked,,True,False,4,0,1,0.072
+flaky_backend,1133,0.0,2,booked,,True,False,4,0,1,0.049
+flaky_backend,1164,0.0,2,booked,,True,False,4,0,1,0.075
+flaky_backend,1195,0.0,2,booked,,True,False,4,0,3,0.051
+flaky_backend,1226,0.0,2,booked,,True,False,4,0,2,0.074
+flaky_backend,1257,0.0,2,booked,,True,False,4,0,2,0.072
+flaky_backend,1288,0.0,2,booked,,True,False,4,0,0,0.069
+flaky_backend,1319,0.0,2,booked,,True,False,4,0,0,0.056
+flaky_backend,1350,0.0,2,booked,,True,False,4,0,1,0.053
+flaky_backend,1381,0.0,2,booked,,True,False,4,0,0,0.051
+flaky_backend,1412,0.0,2,booked,,True,False,4,0,1,0.053
+flaky_backend,1443,0.0,2,booked,,True,False,4,0,2,0.054
+flaky_backend,1474,0.0,2,booked,,True,False,4,0,1,0.045
+flaky_backend,1505,0.0,2,booked,,True,False,4,0,2,0.052
+flaky_backend,1536,0.0,2,booked,,True,False,4,0,1,0.048
+flaky_backend,1567,0.0,2,booked,,True,False,4,0,2,0.038
+flaky_backend,1598,0.0,2,booked,,True,False,4,0,0,0.056
+happy,1000,0.1,2,booked,,True,False,4,0,0,0.045
+happy,1031,0.1,2,booked,,True,False,4,0,0,0.071
+happy,1062,0.1,2,booked,,True,False,4,0,0,0.054
+happy,1093,0.1,2,booked,,True,False,5,0,0,0.038
+happy,1124,0.1,2,booked,,True,False,4,0,0,0.038
+happy,1155,0.1,2,booked,,True,False,4,0,0,0.045
+happy,1186,0.1,2,booked,,True,False,4,0,0,0.053
+happy,1217,0.1,2,booked,,True,False,4,0,0,0.044
+happy,1248,0.1,2,booked,,True,False,4,0,0,0.041
+happy,1279,0.1,2,booked,,True,False,4,0,0,0.052
+happy,1310,0.1,2,booked,,True,False,4,0,0,0.045
+happy,1341,0.1,2,booked,,True,False,4,0,0,0.045
+happy,1372,0.1,2,booked,,True,False,4,0,0,0.047
+happy,1403,0.1,2,booked,,True,False,5,0,0,0.052
+happy,1434,0.1,2,booked,,True,False,4,0,0,0.053
+happy,1465,0.1,2,booked,,True,False,4,0,0,0.07
+happy,1496,0.1,2,booked,,True,False,4,0,0,0.072
+happy,1527,0.1,2,booked,,True,False,5,0,0,0.057
+happy,1558,0.1,2,booked,,True,False,4,0,0,0.069
+happy,1589,0.1,2,booked,,True,False,4,0,0,0.038
+all_at_once,1001,0.1,2,booked,,True,False,2,0,0,0.034
+all_at_once,1032,0.1,2,booked,,True,False,4,0,0,0.074
+all_at_once,1063,0.1,2,booked,,True,False,2,0,0,0.047
+all_at_once,1094,0.1,2,booked,,True,False,2,0,0,0.072
+all_at_once,1125,0.1,2,booked,,True,False,3,0,0,0.124
+all_at_once,1156,0.1,2,booked,,True,False,3,0,0,0.032
+all_at_once,1187,0.1,2,booked,,True,False,2,0,0,0.085
+all_at_once,1218,0.1,2,booked,,True,False,2,0,0,0.031
+all_at_once,1249,0.1,2,booked,,True,False,2,0,0,0.034
+all_at_once,1280,0.1,2,booked,,True,False,2,0,0,0.033
+all_at_once,1311,0.1,2,booked,,True,False,2,0,0,0.024
+all_at_once,1342,0.1,2,booked,,True,False,2,0,0,0.023
+all_at_once,1373,0.1,2,booked,,True,False,2,0,0,0.047
+all_at_once,1404,0.1,2,booked,,True,False,2,0,0,0.071
+all_at_once,1435,0.1,2,booked,,True,False,3,0,0,0.074
+all_at_once,1466,0.1,2,booked,,True,False,2,0,0,0.033
+all_at_once,1497,0.1,2,booked,,True,False,2,0,0,0.033
+all_at_once,1528,0.1,2,booked,,True,False,2,0,0,0.045
+all_at_once,1559,0.1,2,booked,,True,False,2,0,0,0.072
+all_at_once,1590,0.1,2,booked,,True,False,4,0,0,0.045
+correct_day,1002,0.1,2,booked,,True,False,5,0,0,0.067
+correct_day,1033,0.1,2,booked,,True,False,6,0,0,0.138
+correct_day,1064,0.1,2,booked,,True,False,5,0,0,0.059
+correct_day,1095,0.1,2,booked,,True,False,5,0,0,0.082
+correct_day,1126,0.1,2,booked,,True,False,6,0,0,0.065
+correct_day,1157,0.1,2,booked,,True,False,5,0,0,0.053
+correct_day,1188,0.1,2,booked,,True,False,5,0,0,0.04
+correct_day,1219,0.1,2,booked,,True,False,6,0,0,0.127
+correct_day,1250,0.1,2,booked,,True,False,6,0,0,0.086
+correct_day,1281,0.1,2,booked,,True,False,5,0,0,0.084
+correct_day,1312,0.1,2,booked,,True,False,5,0,0,0.045
+correct_day,1343,0.1,2,booked,,True,False,6,0,0,0.096
+correct_day,1374,0.1,2,booked,,True,False,6,0,0,0.052
+correct_day,1405,0.1,2,booked,,True,False,5,0,0,0.103
+correct_day,1436,0.1,2,booked,,True,False,5,0,0,0.058
+correct_day,1467,0.1,2,booked,,True,False,6,0,0,0.071
+correct_day,1498,0.1,2,booked,,True,False,6,0,0,0.089
+correct_day,1529,0.1,2,booked,,True,False,5,0,0,0.05
+correct_day,1560,0.1,2,booked,,True,False,6,0,0,0.073
+correct_day,1591,0.1,2,booked,,True,False,6,0,0,0.07
+correct_time,1003,0.1,2,booked,,True,False,6,0,0,0.097
+correct_time,1034,0.1,2,booked,,True,False,5,0,0,0.059
+correct_time,1065,0.1,2,booked,,True,False,5,0,0,0.07
+correct_time,1096,0.1,2,booked,,True,False,5,0,0,0.08
+correct_time,1127,0.1,2,booked,,True,False,6,0,0,0.076
+correct_time,1158,0.1,2,booked,,True,False,5,0,0,0.076
+correct_time,1189,0.1,2,booked,,True,False,5,0,0,0.083
+correct_time,1220,0.1,2,booked,,True,False,5,0,0,0.057
+correct_time,1251,0.1,2,booked,,True,False,5,0,0,0.071
+correct_time,1282,0.1,2,booked,,True,False,5,0,0,0.052
+correct_time,1313,0.1,2,booked,,True,False,5,0,0,0.066
+correct_time,1344,0.1,2,booked,,True,False,7,0,0,0.074
+correct_time,1375,0.1,2,booked,,True,False,5,0,0,0.071
+correct_time,1406,0.1,2,booked,,True,False,5,0,0,0.079
+correct_time,1437,0.1,2,booked,,True,False,5,0,0,0.083
+correct_time,1468,0.1,2,booked,,True,False,5,0,0,0.051
+correct_time,1499,0.1,2,booked,,True,False,6,0,0,0.057
+correct_time,1530,0.1,2,booked,,True,False,5,0,0,0.086
+correct_time,1561,0.1,2,booked,,True,False,9,0,0,0.075
+correct_time,1592,0.1,2,booked,,True,False,6,0,0,0.072
+taken_slot,1004,0.1,2,booked,,True,False,5,0,0,0.048
+taken_slot,1035,0.1,2,booked,,True,False,5,0,0,0.046
+taken_slot,1066,0.1,2,booked,,True,False,5,0,0,0.06
+taken_slot,1097,0.1,2,booked,,True,False,6,0,0,0.057
+taken_slot,1128,0.1,2,booked,,True,False,5,0,0,0.042
+taken_slot,1159,0.1,2,booked,,True,False,5,0,0,0.061
+taken_slot,1190,0.1,2,booked,,True,False,5,0,0,0.071
+taken_slot,1221,0.1,2,booked,,True,False,5,0,0,0.057
+taken_slot,1252,0.1,2,booked,,True,False,6,0,0,0.063
+taken_slot,1283,0.1,2,booked,,True,False,6,0,0,0.05
+taken_slot,1314,0.1,2,booked,,True,False,5,0,0,0.068
+taken_slot,1345,0.1,2,booked,,True,False,5,0,0,0.049
+taken_slot,1376,0.1,2,booked,,True,False,5,0,0,0.058
+taken_slot,1407,0.1,2,booked,,True,False,5,0,0,0.062
+taken_slot,1438,0.1,2,booked,,True,False,5,0,0,0.07
+taken_slot,1469,0.1,2,booked,,True,False,6,0,0,0.056
+taken_slot,1500,0.1,2,booked,,True,False,5,0,0,0.06
+taken_slot,1531,0.1,2,booked,,True,False,6,0,0,0.051
+taken_slot,1562,0.1,2,booked,,True,False,6,0,0,0.046
+taken_slot,1593,0.1,2,booked,,True,False,6,0,0,0.083
+closed_day,1005,0.1,2,booked,,True,False,5,0,0,0.083
+closed_day,1036,0.1,2,booked,,True,False,5,0,0,0.069
+closed_day,1067,0.1,2,booked,,True,False,6,0,0,0.067
+closed_day,1098,0.1,2,booked,,True,False,5,0,0,0.074
+closed_day,1129,0.1,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.034
+closed_day,1160,0.1,2,transferred,could not understand caller at step 'confirm',False,False,6,0,0,0.074
+closed_day,1191,0.1,2,booked,,True,False,5,0,0,0.072
+closed_day,1222,0.1,2,booked,,True,False,5,0,0,0.067
+closed_day,1253,0.1,2,booked,,True,False,6,0,0,0.074
+closed_day,1284,0.1,2,booked,,True,False,5,0,0,0.074
+closed_day,1315,0.1,2,booked,,True,False,6,0,0,0.05
+closed_day,1346,0.1,2,booked,,True,False,6,0,0,0.062
+closed_day,1377,0.1,2,booked,,True,False,5,0,0,0.087
+closed_day,1408,0.1,2,booked,,True,False,5,0,0,0.087
+closed_day,1439,0.1,2,booked,,True,False,5,0,0,0.056
+closed_day,1470,0.1,2,booked,,True,False,5,0,0,0.052
+closed_day,1501,0.1,2,booked,,True,False,5,0,0,0.076
+closed_day,1532,0.1,2,booked,,True,False,5,0,0,0.07
+closed_day,1563,0.1,2,booked,,True,False,5,0,0,0.046
+closed_day,1594,0.1,2,booked,,True,False,6,0,0,0.065
+interrupt,1006,0.1,2,booked,,True,False,4,1,0,0.073
+interrupt,1037,0.1,2,booked,,True,False,4,1,0,0.059
+interrupt,1068,0.1,2,booked,,True,False,4,1,0,0.076
+interrupt,1099,0.1,2,booked,,True,False,4,1,0,0.043
+interrupt,1130,0.1,2,booked,,True,False,5,1,0,0.086
+interrupt,1161,0.1,2,booked,,True,False,4,1,0,0.042
+interrupt,1192,0.1,2,booked,,True,False,4,1,0,0.069
+interrupt,1223,0.1,2,booked,,True,False,5,1,0,0.076
+interrupt,1254,0.1,2,booked,,True,False,5,1,0,0.047
+interrupt,1285,0.1,2,booked,,True,False,4,1,0,0.044
+interrupt,1316,0.1,2,booked,,True,False,5,1,0,0.069
+interrupt,1347,0.1,2,booked,,True,False,4,1,0,0.057
+interrupt,1378,0.1,2,booked,,True,False,4,1,0,0.06
+interrupt,1409,0.1,2,booked,,True,False,4,1,0,0.037
+interrupt,1440,0.1,2,booked,,True,False,4,1,0,0.041
+interrupt,1471,0.1,2,booked,,True,False,4,1,0,0.065
+interrupt,1502,0.1,2,booked,,True,False,4,1,0,0.06
+interrupt,1533,0.1,2,booked,,True,False,4,1,0,0.048
+interrupt,1564,0.1,2,booked,,True,False,4,1,0,0.051
+interrupt,1595,0.1,2,booked,,True,False,4,1,0,0.07
+silence,1007,0.1,2,booked,,True,False,5,0,0,0.052
+silence,1038,0.1,2,booked,,True,False,5,0,0,0.042
+silence,1069,0.1,2,booked,,True,False,5,0,0,0.043
+silence,1100,0.1,2,booked,,True,False,5,0,0,0.04
+silence,1131,0.1,2,booked,,True,False,5,0,0,0.045
+silence,1162,0.1,2,booked,,True,False,6,0,0,0.085
+silence,1193,0.1,2,booked,,True,False,5,0,0,0.05
+silence,1224,0.1,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.04
+silence,1255,0.1,2,booked,,True,False,5,0,0,0.062
+silence,1286,0.1,2,booked,,True,False,5,0,0,0.049
+silence,1317,0.1,2,booked,,True,False,5,0,0,0.049
+silence,1348,0.1,2,booked,,True,False,5,0,0,0.052
+silence,1379,0.1,2,booked,,True,False,5,0,0,0.057
+silence,1410,0.1,2,booked,,True,False,5,0,0,0.05
+silence,1441,0.1,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.033
+silence,1472,0.1,2,booked,,True,False,6,0,0,0.056
+silence,1503,0.1,2,booked,,True,False,6,0,0,0.073
+silence,1534,0.1,2,booked,,True,False,5,0,0,0.052
+silence,1565,0.1,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.031
+silence,1596,0.1,2,booked,,True,False,5,0,0,0.043
+human,1008,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.046
+human,1039,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.054
+human,1070,0.1,2,booked,,True,False,5,0,0,0.053
+human,1101,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.052
+human,1132,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.037
+human,1163,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.055
+human,1194,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1225,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.044
+human,1256,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.04
+human,1287,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1318,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.051
+human,1349,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.046
+human,1380,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.053
+human,1411,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.038
+human,1442,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.051
+human,1473,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.029
+human,1504,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.029
+human,1535,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.052
+human,1566,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.071
+human,1597,0.1,2,transferred,caller asked for a person,False,False,2,0,0,0.044
+flaky_backend,1009,0.1,2,booked,,True,False,4,0,2,0.078
+flaky_backend,1040,0.1,2,booked,,True,False,5,0,2,0.062
+flaky_backend,1071,0.1,2,booked,,True,False,4,0,1,0.056
+flaky_backend,1102,0.1,2,booked,,True,False,4,0,1,0.073
+flaky_backend,1133,0.1,2,booked,,True,False,4,0,1,0.046
+flaky_backend,1164,0.1,2,booked,,True,False,4,0,1,0.046
+flaky_backend,1195,0.1,2,booked,,True,False,5,0,3,0.049
+flaky_backend,1226,0.1,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.043
+flaky_backend,1257,0.1,2,booked,,True,False,4,0,2,0.071
+flaky_backend,1288,0.1,2,booked,,True,False,4,0,0,0.076
+flaky_backend,1319,0.1,2,booked,,True,False,4,0,0,0.045
+flaky_backend,1350,0.1,2,booked,,True,False,4,0,1,0.053
+flaky_backend,1381,0.1,2,booked,,True,False,4,0,0,0.052
+flaky_backend,1412,0.1,2,booked,,True,False,4,0,1,0.054
+flaky_backend,1443,0.1,2,booked,,True,False,4,0,2,0.053
+flaky_backend,1474,0.1,2,booked,,True,False,4,0,1,0.034
+flaky_backend,1505,0.1,2,booked,,True,False,4,0,2,0.056
+flaky_backend,1536,0.1,2,booked,,True,False,4,0,1,0.048
+flaky_backend,1567,0.1,2,booked,,True,False,5,0,2,0.041
+flaky_backend,1598,0.1,2,booked,,True,False,5,0,0,0.053
+happy,1000,0.2,2,booked,,True,False,6,0,0,0.053
+happy,1031,0.2,2,booked,,True,False,4,0,0,0.071
+happy,1062,0.2,2,booked,,True,False,5,0,0,0.041
+happy,1093,0.2,2,transferred,could not understand caller at step 'confirm',False,False,7,0,0,0.047
+happy,1124,0.2,2,booked,,True,False,4,0,0,0.044
+happy,1155,0.2,2,booked,,True,False,4,0,0,0.046
+happy,1186,0.2,2,booked,,True,False,5,0,0,0.06
+happy,1217,0.2,2,booked,,True,False,4,0,0,0.04
+happy,1248,0.2,2,booked,,True,False,4,0,0,0.04
+happy,1279,0.2,2,booked,,True,False,4,0,0,0.052
+happy,1310,0.2,2,transferred,could not understand caller at step 'time',False,False,5,0,0,0.043
+happy,1341,0.2,2,booked,,True,False,4,0,0,0.054
+happy,1372,0.2,2,booked,,True,False,4,0,0,0.073
+happy,1403,0.2,2,booked,,True,False,4,0,0,0.042
+happy,1434,0.2,2,booked,,True,False,5,0,0,0.041
+happy,1465,0.2,2,transferred,could not understand caller at step 'name',False,False,2,0,0,0.007
+happy,1496,0.2,2,booked,,True,False,7,0,0,0.096
+happy,1527,0.2,2,booked,,True,False,5,0,0,0.047
+happy,1558,0.2,2,booked,,True,False,5,0,0,0.052
+happy,1589,0.2,2,booked,,True,False,4,0,0,0.039
+all_at_once,1001,0.2,2,booked,,True,False,4,0,0,0.053
+all_at_once,1032,0.2,2,booked,,True,False,2,0,0,0.071
+all_at_once,1063,0.2,2,booked,,True,False,2,0,0,0.024
+all_at_once,1094,0.2,2,booked,,True,False,2,0,0,0.05
+all_at_once,1125,0.2,2,booked,,True,False,4,0,0,0.153
+all_at_once,1156,0.2,2,booked,,True,False,3,0,0,0.059
+all_at_once,1187,0.2,2,booked,,True,False,2,0,0,0.071
+all_at_once,1218,0.2,2,booked,,True,False,2,0,0,0.025
+all_at_once,1249,0.2,2,booked,,True,False,3,0,0,0.034
+all_at_once,1280,0.2,2,booked,,True,False,2,0,0,0.034
+all_at_once,1311,0.2,2,booked,,True,False,2,0,0,0.023
+all_at_once,1342,0.2,2,booked,,True,False,2,0,0,0.024
+all_at_once,1373,0.2,2,booked,,True,False,3,0,0,0.079
+all_at_once,1404,0.2,2,booked,,True,False,3,0,0,0.082
+all_at_once,1435,0.2,2,booked,,True,False,4,0,0,0.043
+all_at_once,1466,0.2,2,booked,,True,False,2,0,0,0.032
+all_at_once,1497,0.2,2,booked,,True,False,4,0,0,0.058
+all_at_once,1528,0.2,2,booked,,True,False,2,0,0,0.038
+all_at_once,1559,0.2,2,booked,,True,False,2,0,0,0.051
+all_at_once,1590,0.2,2,booked,,True,False,2,0,0,0.05
+correct_day,1002,0.2,2,booked,,True,False,5,0,0,0.067
+correct_day,1033,0.2,2,booked,,True,False,6,0,0,0.065
+correct_day,1064,0.2,2,booked,,True,False,6,0,0,0.055
+correct_day,1095,0.2,2,booked,,True,False,6,0,0,0.074
+correct_day,1126,0.2,2,booked,,True,False,6,0,0,0.051
+correct_day,1157,0.2,2,booked,,True,False,5,0,0,0.056
+correct_day,1188,0.2,2,booked,,True,False,5,0,0,0.061
+correct_day,1219,0.2,2,booked,,True,False,5,0,0,0.058
+correct_day,1250,0.2,2,booked,,True,False,6,0,0,0.072
+correct_day,1281,0.2,2,booked,,True,False,6,0,0,0.113
+correct_day,1312,0.2,2,transferred,could not understand caller at step 'day',False,False,7,0,0,0.038
+correct_day,1343,0.2,2,booked,,True,False,7,0,0,0.072
+correct_day,1374,0.2,2,booked,,True,False,5,0,0,0.057
+correct_day,1405,0.2,2,booked,,True,False,6,0,0,0.093
+correct_day,1436,0.2,2,booked,,True,False,5,0,0,0.06
+correct_day,1467,0.2,2,booked,,False,True,6,0,0,0.074
+correct_day,1498,0.2,2,booked,,True,False,5,0,0,0.096
+correct_day,1529,0.2,2,booked,,True,False,5,0,0,0.047
+correct_day,1560,0.2,2,booked,,True,False,7,0,0,0.08
+correct_day,1591,0.2,2,booked,,True,False,6,0,0,0.072
+correct_time,1003,0.2,2,booked,,True,False,5,0,0,0.056
+correct_time,1034,0.2,2,booked,,True,False,6,0,0,0.072
+correct_time,1065,0.2,2,booked,,True,False,5,0,0,0.074
+correct_time,1096,0.2,2,booked,,True,False,6,0,0,0.064
+correct_time,1127,0.2,2,booked,,True,False,5,0,0,0.055
+correct_time,1158,0.2,2,booked,,True,False,6,0,0,0.061
+correct_time,1189,0.2,2,transferred,could not understand caller at step 'confirm',False,False,6,0,0,0.047
+correct_time,1220,0.2,2,booked,,True,False,5,0,0,0.062
+correct_time,1251,0.2,2,booked,,True,False,8,0,0,0.064
+correct_time,1282,0.2,2,booked,,True,False,8,0,0,0.07
+correct_time,1313,0.2,2,booked,,True,False,9,0,0,0.067
+correct_time,1344,0.2,2,booked,,True,False,9,0,0,0.069
+correct_time,1375,0.2,2,booked,,True,False,5,0,0,0.066
+correct_time,1406,0.2,2,booked,,True,False,5,0,0,0.06
+correct_time,1437,0.2,2,booked,,True,False,5,0,0,0.07
+correct_time,1468,0.2,2,booked,,True,False,5,0,0,0.052
+correct_time,1499,0.2,2,booked,,True,False,6,0,0,0.039
+correct_time,1530,0.2,2,booked,,True,False,5,0,0,0.059
+correct_time,1561,0.2,2,booked,,True,False,5,0,0,0.072
+correct_time,1592,0.2,2,booked,,True,False,6,0,0,0.055
+taken_slot,1004,0.2,2,booked,,True,False,5,0,0,0.067
+taken_slot,1035,0.2,2,booked,,True,False,6,0,0,0.065
+taken_slot,1066,0.2,2,transferred,could not understand caller at step 'name',False,False,2,0,0,0.008
+taken_slot,1097,0.2,2,booked,,True,False,5,0,0,0.051
+taken_slot,1128,0.2,2,booked,,True,False,7,0,0,0.056
+taken_slot,1159,0.2,2,booked,,True,False,6,0,0,0.06
+taken_slot,1190,0.2,2,booked,,True,False,5,0,0,0.071
+taken_slot,1221,0.2,2,booked,,True,False,5,0,0,0.083
+taken_slot,1252,0.2,2,booked,,True,False,10,0,0,0.081
+taken_slot,1283,0.2,2,booked,,True,False,5,0,0,0.058
+taken_slot,1314,0.2,2,booked,,True,False,6,0,0,0.055
+taken_slot,1345,0.2,2,booked,,True,False,6,0,0,0.059
+taken_slot,1376,0.2,2,booked,,True,False,5,0,0,0.058
+taken_slot,1407,0.2,2,booked,,True,False,5,0,0,0.047
+taken_slot,1438,0.2,2,booked,,True,False,5,0,0,0.069
+taken_slot,1469,0.2,2,booked,,True,False,7,0,0,0.079
+taken_slot,1500,0.2,2,booked,,True,False,5,0,0,0.068
+taken_slot,1531,0.2,2,booked,,True,False,6,0,0,0.051
+taken_slot,1562,0.2,2,transferred,call too long,False,False,15,0,0,0.09
+taken_slot,1593,0.2,2,booked,,True,False,5,0,0,0.055
+closed_day,1005,0.2,2,booked,,True,False,5,0,0,0.086
+closed_day,1036,0.2,2,booked,,True,False,5,0,0,0.071
+closed_day,1067,0.2,2,booked,,True,False,5,0,0,0.049
+closed_day,1098,0.2,2,booked,,True,False,5,0,0,0.088
+closed_day,1129,0.2,2,booked,,True,False,5,0,0,0.072
+closed_day,1160,0.2,2,booked,,True,False,5,0,0,0.071
+closed_day,1191,0.2,2,booked,,True,False,5,0,0,0.075
+closed_day,1222,0.2,2,booked,,True,False,6,0,0,0.06
+closed_day,1253,0.2,2,booked,,True,False,7,0,0,0.079
+closed_day,1284,0.2,2,booked,,True,False,6,0,0,0.075
+closed_day,1315,0.2,2,transferred,could not understand caller at step 'day',False,False,4,0,0,0.029
+closed_day,1346,0.2,2,transferred,could not understand caller at step 'day',False,False,4,0,0,0.038
+closed_day,1377,0.2,2,transferred,could not understand caller at step 'name',False,False,2,0,0,0.006
+closed_day,1408,0.2,2,booked,,True,False,6,0,0,0.054
+closed_day,1439,0.2,2,booked,,True,False,8,0,0,0.067
+closed_day,1470,0.2,2,booked,,True,False,5,0,0,0.05
+closed_day,1501,0.2,2,booked,,True,False,5,0,0,0.074
+closed_day,1532,0.2,2,booked,,True,False,6,0,0,0.048
+closed_day,1563,0.2,2,booked,,True,False,6,0,0,0.055
+closed_day,1594,0.2,2,booked,,True,False,5,0,0,0.07
+interrupt,1006,0.2,2,booked,,True,False,5,1,0,0.054
+interrupt,1037,0.2,2,booked,,True,False,4,1,0,0.051
+interrupt,1068,0.2,2,booked,,True,False,6,1,0,0.092
+interrupt,1099,0.2,2,booked,,True,False,4,1,0,0.044
+interrupt,1130,0.2,2,transferred,could not understand caller at step 'name',False,False,2,1,0,0.007
+interrupt,1161,0.2,2,booked,,True,False,5,1,0,0.042
+interrupt,1192,0.2,2,booked,,True,False,4,1,0,0.053
+interrupt,1223,0.2,2,booked,,True,False,4,1,0,0.047
+interrupt,1254,0.2,2,booked,,True,False,5,1,0,0.051
+interrupt,1285,0.2,2,booked,,True,False,5,1,0,0.046
+interrupt,1316,0.2,2,booked,,True,False,4,1,0,0.051
+interrupt,1347,0.2,2,booked,,True,False,4,1,0,0.059
+interrupt,1378,0.2,2,booked,,True,False,4,1,0,0.06
+interrupt,1409,0.2,2,booked,,True,False,5,1,0,0.054
+interrupt,1440,0.2,2,booked,,True,False,4,1,0,0.064
+interrupt,1471,0.2,2,booked,,True,False,4,1,0,0.044
+interrupt,1502,0.2,2,booked,,True,False,4,1,0,0.07
+interrupt,1533,0.2,2,booked,,True,False,5,1,0,0.033
+interrupt,1564,0.2,2,booked,,True,False,4,1,0,0.061
+interrupt,1595,0.2,2,booked,,True,False,4,1,0,0.045
+silence,1007,0.2,2,booked,,True,False,5,0,0,0.038
+silence,1038,0.2,2,booked,,True,False,6,0,0,0.045
+silence,1069,0.2,2,booked,,True,False,5,0,0,0.047
+silence,1100,0.2,2,booked,,True,False,6,0,0,0.041
+silence,1131,0.2,2,booked,,True,False,5,0,0,0.037
+silence,1162,0.2,2,booked,,True,False,6,0,0,0.052
+silence,1193,0.2,2,booked,,True,False,5,0,0,0.044
+silence,1224,0.2,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.063
+silence,1255,0.2,2,booked,,True,False,6,0,0,0.074
+silence,1286,0.2,2,booked,,True,False,5,0,0,0.045
+silence,1317,0.2,2,booked,,True,False,6,0,0,0.052
+silence,1348,0.2,2,booked,,True,False,6,0,0,0.052
+silence,1379,0.2,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.036
+silence,1410,0.2,2,booked,,True,False,5,0,0,0.051
+silence,1441,0.2,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.035
+silence,1472,0.2,2,booked,,True,False,6,0,0,0.058
+silence,1503,0.2,2,booked,,True,False,5,0,0,0.053
+silence,1534,0.2,2,transferred,could not understand caller at step 'name',False,False,2,0,0,0.007
+silence,1565,0.2,2,transferred,could not understand caller at step 'name',False,False,2,0,0,0.006
+silence,1596,0.2,2,booked,,True,False,5,0,0,0.049
+human,1008,0.2,2,booked,,True,False,6,0,0,0.072
+human,1039,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.04
+human,1070,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.052
+human,1101,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.056
+human,1132,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.045
+human,1163,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.052
+human,1194,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.062
+human,1225,0.2,2,booked,,True,False,5,0,0,0.053
+human,1256,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.041
+human,1287,0.2,2,booked,,True,False,5,0,0,0.076
+human,1318,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.052
+human,1349,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.043
+human,1380,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.039
+human,1411,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.038
+human,1442,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.039
+human,1473,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.037
+human,1504,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.03
+human,1535,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.055
+human,1566,0.2,2,transferred,caller asked for a person,False,False,2,0,0,0.034
+human,1597,0.2,2,transferred,could not understand caller at step 'day',False,False,3,0,0,0.044
+flaky_backend,1009,0.2,2,booked,,True,False,4,0,2,0.077
+flaky_backend,1040,0.2,2,booked,,True,False,5,0,2,0.051
+flaky_backend,1071,0.2,2,booked,,True,False,4,0,1,0.049
+flaky_backend,1102,0.2,2,booked,,True,False,6,0,1,0.046
+flaky_backend,1133,0.2,2,booked,,True,False,4,0,1,0.067
+flaky_backend,1164,0.2,2,booked,,True,False,4,0,1,0.046
+flaky_backend,1195,0.2,2,booked,,True,False,4,0,3,0.054
+flaky_backend,1226,0.2,2,booked,,True,False,4,0,2,0.075
+flaky_backend,1257,0.2,2,booked,,True,False,5,0,2,0.063
+flaky_backend,1288,0.2,2,booked,,True,False,4,0,0,0.07
+flaky_backend,1319,0.2,2,booked,,False,True,6,0,1,0.114
+flaky_backend,1350,0.2,2,booked,,True,False,5,0,1,0.082
+flaky_backend,1381,0.2,2,booked,,True,False,5,0,0,0.046
+flaky_backend,1412,0.2,2,booked,,True,False,6,0,1,0.075
+flaky_backend,1443,0.2,2,booked,,True,False,5,0,2,0.053
+flaky_backend,1474,0.2,2,booked,,True,False,5,0,1,0.033
+flaky_backend,1505,0.2,2,booked,,True,False,5,0,2,0.054
+flaky_backend,1536,0.2,2,booked,,True,False,4,0,1,0.056
+flaky_backend,1567,0.2,2,booked,,True,False,5,0,2,0.046
+flaky_backend,1598,0.2,2,booked,,True,False,4,0,0,0.046

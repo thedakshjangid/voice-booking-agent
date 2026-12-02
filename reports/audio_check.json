@@ -1,0 +1,118 @@
+{
+  "overall": {
+    "utterances": 84,
+    "word_error_rate_pct": 141.8,
+    "slot_correct_pct": 19.0
+  },
+  "by_condition": {
+    "clean_16k": {
+      "utterances": 42,
+      "word_error_rate_pct": 94.6,
+      "slot_correct_pct": 21.4
+    },
+    "phone_8k_noise": {
+      "utterances": 42,
+      "word_error_rate_pct": 188.9,
+      "slot_correct_pct": 16.7
+    }
+  },
+  "by_voice": {
+    "en-us": {
+      "utterances": 28,
+      "word_error_rate_pct": 121.4,
+      "slot_correct_pct": 32.1
+    },
+    "en-gb": {
+      "utterances": 28,
+      "word_error_rate_pct": 166.4,
+      "slot_correct_pct": 7.1
+    },
+    "en-us+f3": {
+      "utterances": 28,
+      "word_error_rate_pct": 137.5,
+      "slot_correct_pct": 17.9
+    }
+  },
+  "examples": [
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "tuesday",
+      "heard": "two",
+      "wer": 1.0,
+      "slot_correct": false
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "friday please",
+      "heard": "friday the",
+      "wer": 0.5,
+      "slot_correct": true
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "how about monday",
+      "heard": "how uh",
+      "wer": 0.667,
+      "slot_correct": false
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "saturday",
+      "heard": "",
+      "wer": 1.0,
+      "slot_correct": false
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "thursday",
+      "heard": "thirty",
+      "wer": 1.0,
+      "slot_correct": false
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "wednesday",
+      "heard": "wednesday",
+      "wer": 0.0,
+      "slot_correct": true
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "ten am",
+      "heard": "am at",
+      "wer": 1.0,
+      "slot_correct": false
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "at four pm",
+      "heard": "uh four pm",
+      "wer": 0.333,
+      "slot_correct": true
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "at eleven am",
+      "heard": "at eleven uh",
+      "wer": 0.333,
+      "slot_correct": true
+    },
+    {
+      "voice": "en-us",
+      "condition": "clean_16k",
+      "said": "nine thirty am",
+      "heard": "uh on thirty um",
+      "wer": 1.0,
+      "slot_correct": false
+    }
+  ]
+}
